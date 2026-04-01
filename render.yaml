@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: refugee-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python refugee_bot.py
