@@ -5,6 +5,7 @@ Free to use - No paid APIs required
 """
 
 import logging
+import os
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import (
     Application,
@@ -23,7 +24,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # ─── Replace with your token from BotFather ──────────────────────────────────
-BOT_TOKEN = "8647078740:AAF175TY0Xq1bDQagbk9SGWWxaMO0ty2uIw"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 # ─── FAQ Data (English / Amharic / Arabic) ───────────────────────────────────
 FAQS = [
